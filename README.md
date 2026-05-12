@@ -1,10 +1,26 @@
-- 👋 Hi, I’m @Zahraqodsivand
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# پروژه ماشین حساب با پایتون
 
-<!---
-Zahraqodsivand/Zahraqodsivand is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+این یک پروژه ساده ماشین‌حساب خط فرمانی (CLI) با زبان پایتون است.
+
+## قابلیت‌ها
+- جمع
+- تفریق
+- ضرب
+- تقسیم (به همراه مدیریت خطای تقسیم بر صفر)
+- توان
+
+## اجرای برنامه
+```bash
+python3 calculator.py
+```
+
+## اجرای تست‌ها
+ابتدا وابستگی‌ها را نصب کنید:
+```bash
+pip install -r requirements.txt
+```
+
+سپس تست‌ها را اجرا کنید:
+```bash
+pytest -q
+```
